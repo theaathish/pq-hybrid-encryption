@@ -1,0 +1,29 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Private/public key material and per-file decryption keys
+keys/
+keys-test/
+*.key
+*.vault
+*.bin
+
+# Encrypted and decrypted runtime data
+out/
+data/
+restored/
+*.enc
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local tooling
+.DS_Store
+.vscode/
+.idea/
